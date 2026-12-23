@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Android Performance</string>
+    <string name="loading_history">Загрузка истории…</string>
+    <string name="database_error">Не удалось открыть или прочитать базу данных.</string>
+    <string name="start_test">Запустить тест</string>
+    <string name="mode_title">Режим тестирования</string>
+    <string name="diagnostic">Диагностика</string>
+    <string name="reference">Сбор эталона</string>
+    <string name="test_description">10 повторений · матрицы 384 × 384</string>
+    <string name="test_running">Выполняется серия из 10 измерений…</string>
+    <string name="test_saved">Серия сохранена в истории.</string>
+    <string name="test_error">Не удалось завершить тест. Серия не сохранена. Попробуйте ещё раз.</string>
+    <string name="result_date">%1$s · %2$s</string>
+    <string name="result_title">Результат серии</string>
+    <string name="empty_result">Запустите тест, чтобы получить результат.</string>
+    <string name="median_label">Медианное время вычисления</string>
+    <string name="references_title">Сравнение с эталонами</string>
+    <string name="conditions_title">Условия устройства</string>
+    <string name="reference_hint">Для диагностики нужны по 10 стабильных эталонных серий в нормальных и аналогичных условиях.</string>
+    <string name="chart_title">График производительности</string>
+    <string name="all_history">Вся история</string>
+    <string name="similar_conditions">Аналогичные условия</string>
+    <string name="chart_count">Серий на графике: %1$d</string>
+    <string name="chart_empty">Нет измерений</string>
+    <string name="chart_legend">Медиана времени · оранжевая точка — текущая серия</string>
+    <string name="filter_unavailable">Для сравнения нужна серия со стабильными известными условиями.</string>
+    <string name="open_history">История тестов</string>
+    <string name="history_empty">История пока пуста.</string>
+    <string name="history_count">Сохранено серий: %1$d. Нажмите на серию для деталей.</string>
+    <string name="back">Назад</string>
+    <string name="session_details">Серия №%1$d</string>
+    <string name="close">Закрыть</string>
+</resources>
